@@ -19,8 +19,12 @@ sleep 2
 tap btnAddKey
 sleep 2
 adb exec-out screencap -p > s3_keyadded.png
+adb shell dumpsys window | grep -m1 mCurrentFocus || true
+adb shell input keyevent 4
+sleep 1
 adb shell input keyevent 4
 sleep 3
+adb shell dumpsys window | grep -m1 mCurrentFocus || true
 tap etCommand
 adb shell input text "open the settings app"
 sleep 1
