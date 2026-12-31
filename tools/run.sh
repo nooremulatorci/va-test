@@ -26,7 +26,7 @@ adb shell input keyevent 4
 sleep 3
 adb shell dumpsys window | grep -m1 mCurrentFocus || true
 tap etCommand
-adb shell input text "open the settings app"
+adb shell input text "open%s the%s settings%s app"
 sleep 1
 adb shell input keyevent 4
 sleep 2
